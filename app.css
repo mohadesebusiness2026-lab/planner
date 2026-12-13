@@ -1,0 +1,2 @@
+.acct{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-top:4px}
+.acct .lnk{border:0;background:none;color:var(--pink);font:600 13px Vazirmatn,sans-serif;cursor:pointer;min-height:32px}
